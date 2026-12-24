@@ -2,7 +2,7 @@
 rob@github:~$ cat /etc/motd
 
   Welcome. You have reached the GitHub profile of Rob.
-  Last login: Thu Dec 24 04:22:53 2026 from the internet
+  Last login: Thu Dec 24 12:58:46 2026 from the internet
   System uptime: several decades and counting.
 
 rob@github:~$ cat interests.txt
@@ -15,8 +15,8 @@ rob@github:~$ cat interests.txt
 
 rob@github:~$ ls projects/
 
-  drwxr-xr-x  <a href="https://github.com/andimrob/andimrob.github.io">andimrob.github.io/</a>
-  drwxrwxr-x  <a href="https://github.com/andimrob/agent-stack">agent-stack/</a>
+  drwxr-xr-x  <a href="https://github.com/andimrob/agent-stack">agent-stack/</a>
+  drwxrwxr-x  <a href="https://github.com/andimrob/andimrob.github.io">andimrob.github.io/</a>
   drwxr-x---  <a href="https://github.com/andimrob/dotfiles">dotfiles/</a>
 
 rob@github:~$ git log --oneline --reverse
